@@ -1,0 +1,20 @@
+{
+  "name": "iam_rolesanywhere_session",
+  "package": "iam_rolesanywhere_session",
+  "version": "1.0.0",
+  "title": "مكتبة iam_rolesanywhere_session للغة APL",
+  "description": "مكتبة iam_rolesanywhere_session للغة APL. كلمات عربية للغة APL تلف حزمة iam_rolesanywhere_session.",
+  "entry": "iam_rolesanywhere_session_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "iam_rolesanywhere_session"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "iam_rolesanywhere_session"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-iam_rolesanywhere_session"
+}
