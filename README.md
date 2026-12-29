@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة iam_rolesanywhere_session للغة APL
 
 مكتبة iam_rolesanywhere_session للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `iam_rolesanywhere_session`.
